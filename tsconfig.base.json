@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "types": ["bun-types", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "@platform/kernel": [
+        "../../gutu-core/framework/core/platform-kernel/src/index.ts"
+      ],
+      "@platform/storage": [
+        "../../libraries/gutu-lib-storage/framework/libraries/storage/src/index.ts"
+      ]
+    },
+    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+  }
+}

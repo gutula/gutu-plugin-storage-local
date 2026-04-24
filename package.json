@@ -1,0 +1,16 @@
+{
+  "name": "gutu-plugin-storage-local",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "framework/builtin-plugins/*"
+  ],
+  "scripts": {
+    "build": "bun run --cwd framework/builtin-plugins/storage-local build",
+    "typecheck": "bun run --cwd framework/builtin-plugins/storage-local typecheck",
+    "lint": "bun run --cwd framework/builtin-plugins/storage-local lint",
+    "test": "bun run --cwd framework/builtin-plugins/storage-local test",
+    "test:unit": "bun run --cwd framework/builtin-plugins/storage-local test:unit",
+    "test:contracts": "bun run --cwd framework/builtin-plugins/storage-local test:contracts"
+  }
+}
